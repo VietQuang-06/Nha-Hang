@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>HAH Restaurant</title>
+        <meta charset="UTF-8">
+        <meta http-equiv="refresh" content="0;url=home">
+    </head>
+    <body>
+        <p>Đang chuyển hướng đến trang chủ... <a href="home">Click here</a> nếu không tự động chuyển.</p>
+        <script>
+            // Fallback redirect nếu meta refresh không hoạt động
+            var path = window.location.pathname;
+            var contextPath = path.substring(0, path.lastIndexOf('/'));
+            window.location.href = contextPath + '/home';
+        </script>
+    </body>
+</html>
